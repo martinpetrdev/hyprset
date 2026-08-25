@@ -28,15 +28,7 @@ Go:
 go install github.com/martinpetrdev/hyprset
 ```
 
-### 2. Register in hyprland config
-
-Add the following line to the end of your hyprland config (`~/.config/hypr/hyprland.lua`):
-
-```lua
-require("hyprset")
-```
-
-### 3. Initialize hyprset
+### 2. Initialize hyprset
 
 Run the following command to initialize hyprset:
 
@@ -49,6 +41,14 @@ hyprset init
 > not overwritten. Hyprset creates its own file, which overrides your hyprland config (while not touching your config file).
 > Hyprset does currently not support reading your existing configuration, as such, you will have to
 > configure everything again via hyprset, after you initialize it. This will be solved in future releases.
+
+### 3. Register in hyprland config
+
+Add the following line to the end of your hyprland config (`~/.config/hypr/hyprland.lua`):
+
+```lua
+require("hyprset")
+```
 
 ## Available commands
 
