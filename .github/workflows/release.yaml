@@ -1,0 +1,27 @@
+on:
+  push:
+    tags: ["v*"]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: ./go.mod
+
+      - name: version
+        id: v
+        run: |
+          echo "v=${{ github.ref_name }}"
+
+      - run: make build version=${{ steps.v.outputs.v }}
+
+      - env:
+          GH_TOKEN: "${{ github.token }}"
+        run: |
+          gh release create "${{ github.ref_name }}" ./bin/hyprset --generate-notes
