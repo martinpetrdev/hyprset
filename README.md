@@ -41,7 +41,7 @@ Run the following command to initialize hyprset:
 hyprset init
 ```
 
-> ![IMPORTANT]
+> [!IMPORTANT]
 > Hyprset will currently set the defaults, after you initialize it. Don't worry, your hyprland config file was
 > not overwritten. Hyprset creates its own file, which overrides your hyprland config (while not touching your config file).
 > Hyprset does currently not support reading your existing configuration, as such, you will have to
