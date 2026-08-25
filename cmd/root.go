@@ -15,6 +15,7 @@ var rootCmd = &cobra.Command{
 func init() {
 	rootCmd.AddCommand(KeyboardCmd)
 	rootCmd.AddCommand(VersionCmd)
+	rootCmd.AddCommand(InitCmd)
 }
 
 func Execute() {
