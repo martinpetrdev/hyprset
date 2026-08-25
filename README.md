@@ -16,8 +16,11 @@ To install hyprset, follow the steps below.
 One line script (downloads binary and puts it in /usr/local/bin):
 
 ```bash
-curl -fsSL https://github.com/martinpetrdev/hyprset/releases/latest/download/hyprset -o /usr/local/bin/hyprset && chmod +x /usr/local/bin/hyprset
+bash -c "curl -fsSL https://github.com/martinpetrdev/hyprset/releases/latest/download/hyprset -o /usr/local/bin/hyprset && chmod +x /usr/local/bin/hyprset"
 ```
+
+> [!NOTE]
+> You may need to add `sudo` in front of the command, if you don't have write access to `/usr/local/bin`.
 
 Go:
 
