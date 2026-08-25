@@ -17,7 +17,7 @@ jobs:
       - name: version
         id: v
         run: |
-          echo "v=${{ github.ref_name }}"
+          echo "v=${{ github.ref_name }}" >> "$GITHUB_OUTPUT"
 
       - run: make build version=${{ steps.v.outputs.v }}
 
